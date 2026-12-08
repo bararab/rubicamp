@@ -1,0 +1,1 @@
+let buah = ["apel", "jeruk", "pisang", "mangga", "anggur"];
